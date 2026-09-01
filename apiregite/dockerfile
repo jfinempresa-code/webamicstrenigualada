@@ -1,0 +1,6 @@
+FROM 'node:26-alpine3.23'
+WORDIR '/APP'
+COPY package*.json .
+RUN npm i 
+COPY . .
+CMD {"npm","start"}
