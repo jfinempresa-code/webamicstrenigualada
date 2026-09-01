@@ -4,6 +4,5 @@ services:
     build:
       context: ./apiregite
       dockerfile: dockerfile
-    ports: 
-       - "3000:3000"
-       
+    ports:
+      - "3000:3000"
