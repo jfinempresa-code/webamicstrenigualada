@@ -2,12 +2,11 @@ FROM node:26-alpine3.23
 
 WORKDIR /app
 
-COPY package*.json ./
-
+COPY apiregite/package*.json ./
 RUN npm install
 
-COPY . .
+COPY apiregite/ ./
 
-EXPOSE 3000
+EXPOSE 8080
 
 CMD ["npm", "start"]
